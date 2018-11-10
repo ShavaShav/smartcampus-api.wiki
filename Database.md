@@ -12,10 +12,10 @@ Add a new graph, and start it. The bolt server should default to localhost:7687,
 
 **NOTE**: Neo4j Desktop provides Enterprise edition for free, so we can set `NEO4J_ENTERPRISE=true`. Careful though, CI testing (and most likely production) will happen on the Community edition where constraints such as EXISTS are unavailable.
 
-![overview](/uploads/c25d095c7ac774cea730d925746750fb/overview.png)
+<a href="https://ibb.co/mCRjCq"><img src="https://preview.ibb.co/fHURQA/overview.png" alt="overview" border="0"></a>
 >  Overview screen of Neo4J desktop with two graphs
 
-![browser](/uploads/99acc8cfb51ca12947e77ca74a9fec38/browser.png)
+<a href="https://ibb.co/d75NyV"><img src="https://preview.ibb.co/kw2PCq/browser.png" alt="browser" border="0"></a>
 > Browser with a few nodes in database
 
 
